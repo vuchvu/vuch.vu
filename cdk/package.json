@@ -2,11 +2,11 @@
   "name": "vuch-vu-cdk",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.31.0",
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.15.1",
       "onFail": "download"
     }
   },
@@ -29,7 +29,7 @@
     "eslint": "^9",
     "prettier": "^3",
     "ts-node": "^10",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.0",
     "typescript-eslint": "^8.71.2"
   },
   "dependencies": {
